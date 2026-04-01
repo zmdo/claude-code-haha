@@ -1,4 +1,4 @@
-# Claude Code Haha
+# AIForce Claude Code
 
 <p align="right"><a href="./README.md">中文</a> | <strong>English</strong></p>
 

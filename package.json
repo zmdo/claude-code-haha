@@ -1,6 +1,6 @@
 {
-  "name": "claude-code-local",
-  "version": "999.0.0-local",
+  "name": "aiforce-claude-code",
+  "version": "2026.4.1",
   "private": true,
   "type": "module",
   "bin": {
